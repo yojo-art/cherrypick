@@ -66,7 +66,7 @@ overrides:
   '@aiscript-dev/aiscript-languageserver': '-'
   chokidar: 5.0.0
   lodash: 4.18.1
-  undici@^7: 7.29.1
+  undici@^7: 8.12.2
   undici@^6: 6.28.1
   '@tabler/icons-webfont>sharp': '-'
 engineStrict: true
