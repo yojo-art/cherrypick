@@ -129,7 +129,7 @@
 		"intersection-observer": "0.12.2",
 		"lightningcss": "1.33.0",
 		"micromatch": "4.0.8",
-		"minimatch": "10.2.6",
+		"minimatch": "11.0.10",
 		"msw": "2.15.0",
 		"msw-storybook-addon": "3.0.0",
 		"nodemon": "3.1.14",
